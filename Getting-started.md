@@ -25,3 +25,5 @@ echo '<pre>'.print_r($ts3->connect(),true).'</pre>';
 ?>
 ```
 The print_r command gives us the possibility to see what connect() returns, in my case an array with success, error and data. Success will contain a boolean, letting you know that your request was okay, error will contain occured errors during the command execution and data will contain requested data if you do so.
+
+Please be sure that you added your webhost ip to the ts-server whitelist, otherwise you may get banned because of too much querys.
