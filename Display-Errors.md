@@ -20,8 +20,10 @@ if(count($tsAdmin->getDebugLog()) > 0) {
 
 The getDebugLog function returns an array like this:
 
-`Array
+```php
+Array
 {
  [0] => Error in login() on line 1908: ErrorID: 520 | Message: invalid loginname or password
  [1] => Error in selectServer() on line 2044: ErrorID: 1540 | Message: convert error
-}`
+}
+```
